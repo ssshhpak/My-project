@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Imperative Toggle</title>
+    <script src=""https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+    </head>
+    <body
+
+    <button id="toggleButton">Toggle Highlight</button>>
+    <p id="text">This paragraph will be highlighted.</p>
+
+    <script>
+        $(document).ready(function() {
+            $('#toggleButton').click(function() {
+                $('#text').toggleClass('highlight');
+            });
+        });
+        </script>
+    </body>
+</html>
